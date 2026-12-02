@@ -987,7 +987,9 @@ const COURSES = [
 
       ],
       project: [
-        { title: "To-Do List", file: "content/5th-semester/CSE207-data-structures/project/To-Do_List.cpp" },
+        { title: "To-Do List Source Code", file: "content/5th-semester/CSE207-data-structures/project/To-Do_List.cpp" },
+        { title: "To-Do List Report", file: "content/5th-semester/CSE207-data-structures/project/To_Do_List_Project_Report.pdf" },
+        { title: "To-Do List Presentation", file: "content/5th-semester/CSE207-data-structures/project/CSE207_Presentation.pdf" },
 
       ],
       resources: [
