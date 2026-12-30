@@ -1346,7 +1346,11 @@ const COURSES = [
         { title: "Introduction to Algorithms", file: "content/7th-semester/CSE246-Algorithms/books/Introduction_to_algorithms-3rd Edition.pdf" },
 
       ],
-      project: [],
+      project: [
+        { title: "Smart Campus Navitaion", file: "content/7th-semester/CSE246-Algorithms/project/main.cpp" },
+        { title: "Project Report", file: "content/7th-semester/CSE246-Algorithms/project/Smart_Campus_Navigation_Report.pdf" },
+
+      ],
       resources: [],
     },
   },
