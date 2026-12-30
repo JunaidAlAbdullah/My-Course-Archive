@@ -1378,7 +1378,7 @@ const COURSES = [
     faculty: "Dr. Md. Nawab Yousuf Ali - NYA",
     semester: "7th Semester",
     term: "Fall 2026",
-    outline: "content/7th-semester/CSE360-Computer-Architecture/resources/CSE360 CourseOutline.pdf",
+    outline: "content/7th-semester/CSE360-Computer-Architecture/resources/CSE360 Course Outline.pdf",
     description: "CPU organization, instruction sets, memory hierarchy, pipelining and I/O systems.",
     categories: {
       slides: [
