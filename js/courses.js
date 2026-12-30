@@ -1459,7 +1459,12 @@ const COURSES = [
       ],
       assignments: [],
       books: [],
-      project: [],
+      project: [
+        { title: "Binary Search in ASM", file: "content/7th-semester/CSE360-computer-architecture/project/binary_search.asm" },
+        { title: "Project Presentation", file: "content/7th-semester/CSE360-computer-architecture/project/CSE360_Binary_Search_Presentation.pdf" },
+        { title: "Project Report", file: "content/7th-semester/CSE360-computer-architecture/project/CSE360_Mini_Project_Report_Corrected.pdf" },
+      
+      ],
       resources: [],
     },
   },
