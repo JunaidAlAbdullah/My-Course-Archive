@@ -1382,13 +1382,21 @@ const COURSES = [
     description: "CPU organization, instruction sets, memory hierarchy, pipelining and I/O systems.",
     categories: {
       slides: [
-        { title: "Lecture 1 Introduction", file: "content/7th-semester/CSE360-computer-architecture/slides/1.pdf" },
-        { title: "Lecture 2 Computer Evolution and Performance", file: "content/7th-semester/CSE360-computer-architecture/slides/2.pdf" },
-        { title: "Lecture 3 Buses", file: "content/7th-semester/CSE360-computer-architecture/slides/3.pdf" },
-        { title: "Lecture 4 Cache Memory and Internal Memory", file: "content/7th-semester/CSE360-computer-architecture/slides/4.pdf" },
-        { title: "Lecture 5 Internal Memory", file: "content/7th-semester/CSE360-computer-architecture/slides/5.pdf" },
-        { title: "Lecture 6 Cache Memory", file: "content/7th-semester/CSE360-computer-architecture/slides/6.pdf" },
-        { title: "Lecture 7 Floating Point", file: "content/7th-semester/CSE360-computer-architecture/slides/7.pdf" },
+        { title: "Lecture 1 Introduction", file: "content/7th-semester/CSE360-computer-architecture/slides/01_Introduction.pdf" },
+        { title: "Lecture 2 Computer Evolution and Performance", file: "content/7th-semester/CSE360-computer-architecture/slides/02_Computer Evolution and Performance.pdf" },
+        { title: "Lecture 3 Buses", file: "content/7th-semester/CSE360-computer-architecture/slides/03_Buses.pdf" },
+        { title: "Lecture 4 Cache Memory and Internal Memory", file: "content/7th-semester/CSE360-computer-architecture/slides/04_Cache_Memory_Internal_Memory_revised_2.pdf" },
+        { title: "Lecture 5 Internal Memory", file: "content/7th-semester/CSE360-computer-architecture/slides/05_Internal_Memory.pdf" },
+        { title: "Lecture 6 Cache Memory", file: "content/7th-semester/CSE360-computer-architecture/slides/06_Cache Memory.pdf" },
+        { title: "Lecture 7 Floating Point", file: "content/7th-semester/CSE360-computer-architecture/slides/07_floating point.pdf" },
+        { title: "Lecture 8 Arithmetic", file: "content/7th-semester/CSE360-computer-architecture/slides/08_Arithmetic.pdf" },
+        { title: "Lecture 9 Instruction Sets characteristicsc", file: "content/7th-semester/CSE360-computer-architecture/slides/09_Instruction Sets characteristics.pdf" },
+        { title: "Lecture 10 Instruction Sets addressing modes", file: "content/7th-semester/CSE360-computer-architecture/slides/10_ Instruction Sets addressing modes_updated.pdf" },
+        { title: "Lecture 11 Processor Structure and Function", file: "content/7th-semester/CSE360-computer-architecture/slides/11_Processor_Structure_and_Function.pdf" },
+        { title: "Lecture 12 MIPS Translation", file: "content/7th-semester/CSE360-computer-architecture/slides/CSE360_MIPS Translation.pdf" },
+        { title: "Lecture 13 SSD", file: "content/7th-semester/CSE360-computer-architecture/slides/Lecture on SSD.pdf" },
+        { title: "Lecture 14 RISC SuperScalar Parallel Processing", file: "content/7th-semester/CSE360-computer-architecture/slides/14_RISC_SuperScalar_Parallel Processing_updated copy.pdf" },
+        
       ],
       notes: [],
       previousQuestions: [
