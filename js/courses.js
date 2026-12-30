@@ -1332,7 +1332,15 @@ const COURSES = [
 
       ],
       notes: [],
-      previousQuestions: [],
+      previousQuestions: [
+        { title: "Quiz 1", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Quiz1.jpg" },
+        { title: "Quiz 2", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Quiz2.jpg" },
+        { title: "Quiz 3", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Quiz3.PNG" },
+        { title: "Lab Evaluation 1", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Lab Evaluation 1.jpeg" },
+        { title: "Lab Evaluation 2", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Lab Evaluation 2.jpeg" },
+        { title: "Lab Evaluation 3", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Lab Evaluation 3.jpg" },
+        { title: "Lab Evaluation 4", file: "content/7th-semester/CSE246-Algorithms/previous-questions/Lab Evaluation 4.jpg" },
+      ],
       assignments: [],
       books: [
         { title: "Introduction to Algorithms", file: "content/7th-semester/CSE246-Algorithms/books/Introduction_to_algorithms-3rd Edition.pdf" },
